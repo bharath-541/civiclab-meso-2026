@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CivicLab Singapore | Urban Civic &amp; Water Learning Prototype</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header>
+  <div class="brand">
+    <span class="brandmark">CL</span>
+    <div><strong>CivicLab</strong><small>Singapore-inspired traffic discipline &amp; water stewardship prototype</small></div>
+  </div>
+  <div class="room-bar">
+    <label for="room">Room</label>
+    <input id="room" value="demo" maxlength="32" pattern="[a-zA-Z0-9_-]+">
+    <button id="join">Join</button>
+    <span id="connection" aria-live="polite">Connecting…</span>
+  </div>
+</header>
+<main>
+  <aside class="sidebar">
+    <div class="eyebrow">LEARNING ROUTE</div>
+    <nav id="scenarios" aria-label="Learning scenarios"></nav>
+    <div class="progress">
+      <div><b>Your progress</b><span id="progress-count">0 / 5</span></div>
+      <progress id="progress" max="5" value="0"></progress>
+      <p id="score">First choices: 0 correct / 0 attempted</p>
+      <button class="secondary" id="restart">Reset my progress</button>
+    </div>
+    <div class="room-card">
+      <div class="eyebrow">SHARED ROOM</div>
+      <b id="member-count">0 connected</b>
+      <p id="ready-count">0 ready to discuss</p>
+      <div id="members"></div>
+      <button id="ready" class="secondary" aria-pressed="false">I'm ready to discuss</button>
+      <small>Room members share the active scenario and discussion readiness. Individual answers stay local to this tab.</small>
+    </div>
+  </aside>
+  <section class="workspace">
+    <div class="scene-head">
+      <div>
+        <div class="eyebrow" id="category"></div>
+        <h1 id="scenario-title"></h1>
+      </div>
+      <div class="scene-controls">
+        <button class="secondary" id="rotate-left" aria-label="Rotate view left" title="Rotate camera left">↶</button>
+        <button class="secondary" id="rotate-right" aria-label="Rotate view right" title="Rotate camera right">↷</button>
+      </div>
+    </div>
+    <div class="scene">
+      <canvas width="1000" height="570" id="scene" role="img" aria-label="Illustrative virtual city scenario"></canvas>
+      <div class="scene-badge" id="scene-label"></div>
+      <div class="sim-bar" id="sim-bar">
+        <button id="signal-btn" class="sim-btn" hidden>Press crossing pole button</button>
+        <button id="barrage-btn" class="sim-btn" hidden>Simulate monsoon + high tide</button>
+        <button id="water-btn" class="sim-btn" hidden>Compare SG vs. hard borewell</button>
+        <span id="sim-status" class="sim-status" aria-live="polite"></span>
+      </div>
+      <div class="scene-foot">Isometric 3D-to-2D canvas projection · interactive scene controls &amp; camera rotation</div>
+    </div>
+    <div class="lesson">
+      <div class="lesson-copy">
+        <div class="eyebrow" id="role"></div>
+        <h2 id="question"></h2>
+        <p id="context"></p>
+        <p class="reflection" id="reflection"></p>
+      </div>
+      <div class="decisions">
+        <div id="choices"></div>
+        <div id="feedback" aria-live="polite" hidden></div>
+        <button id="next" class="secondary" hidden>Next scenario →</button>
+      </div>
+    </div>
+    <footer>
+      <span>Educational prototype · Conceptual representation of Singapore urban systems &amp; India adaptation</span>
+      <a href="https://www.pub.gov.sg/Public/Places-of-Interest/Marina-Barrage" target="_blank" rel="noopener">PUB Marina Barrage</a>
+      <a href="https://www.pub.gov.sg/Public/WaterLoop/Water-Quality/Drinking-Water-Quality" target="_blank" rel="noopener">PUB Water Quality</a>
+      <a href="https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/road_commuter_facilities/friendly-streets.html" target="_blank" rel="noopener">LTA Friendly Streets</a>
+    </footer>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body></html>

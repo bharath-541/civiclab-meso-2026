@@ -1,0 +1,229 @@
+{
+  "environment": {
+    "node": "v22.19.0",
+    "chromium": "159.0.8154.113",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "viewport": "1280 \u00d7 900",
+    "network": "127.0.0.1 loopback, no throttling",
+    "poll_interval_ms": 450,
+    "load_trials": 12,
+    "sync_trials": 20,
+    "clock": "Python perf_counter",
+    "date_utc": "2026-12-23T05:24:39Z",
+    "note": "Automated real Chrome browser test clients; no human participants."
+  },
+  "functional_checks": [
+    {
+      "test": "Two clients join same room",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Push-button triggers timer and GREEN MAN phase",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 1: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Pressing the crossing button triggers the controlled phase change, giving vehicles a clear RED stop signal and pedestrians a protected GREEN crossing window."
+    },
+    {
+      "test": "Scenario 1: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Entering the carriageway before the demand timer stops traffic exposes pedestrians to approaching vehicles and disrupts orderly junction timing."
+    },
+    {
+      "test": "Scenario 1: answer lock",
+      "status": "PASS",
+      "detail": "Both options disabled after first answer."
+    },
+    {
+      "test": "Scenario 2: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Road markings work best alongside mutual verification: confirming vehicles have slowed behind the stop line prevents conflict."
+    },
+    {
+      "test": "Scenario 2: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Markings alone do not physically stop a vehicle; waiting until approaching drivers actually yield keeps the crossing safe."
+    },
+    {
+      "test": "Scenario 2: answer lock",
+      "status": "PASS",
+      "detail": "Both options disabled after first answer."
+    },
+    {
+      "test": "Scenario 3: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Staying inside marked lanes and keeping footpaths clear stabilizes traffic gaps, lowers lateral collision risk, and protects pedestrians."
+    },
+    {
+      "test": "Scenario 3: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Lane straddling and footpath encroachment introduce unpredictable lateral conflicts and push pedestrians into moving traffic."
+    },
+    {
+      "test": "Scenario 3: answer lock",
+      "status": "PASS",
+      "detail": "Both options disabled after first answer."
+    },
+    {
+      "test": "Marina Barrage storm/high-tide gate toggle updates scene",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 4: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Separating saline tides while capturing urban runoff turns monsoon rain into reliable freshwater storage and reduces urban flooding."
+    },
+    {
+      "test": "Scenario 4: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Uncontrolled mixing and uncollected runoff waste scarce freshwater while leaving low-lying urban neighbourhoods exposed to flood surges."
+    },
+    {
+      "test": "Scenario 4: answer lock",
+      "status": "PASS",
+      "detail": "Both options disabled after first answer."
+    },
+    {
+      "test": "Water hardness comparison toggle updates scene",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 5: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Advanced treatment and household stewardship work together; lowering demand preserves reservoir reserves and treatment energy."
+    },
+    {
+      "test": "Scenario 5: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Membrane filtration and RO require substantial infrastructure and energy; wasting treated tap water still stresses supply systems."
+    },
+    {
+      "test": "Scenario 5: answer lock",
+      "status": "PASS",
+      "detail": "Both options disabled after first answer."
+    },
+    {
+      "test": "Five-scenario route completion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Individual score privacy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Reset clears individual progress",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Peer readiness shared",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario switch clears readiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Twenty peer synchronization trials",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Independent room isolation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Invalid API scenario rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Invalid room identifier rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Camera rotation changes projection",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Keyboard activates a choice",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Leave and rejoin different room",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Rejoin receives current shared scenario",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Narrow viewport without horizontal page overflow",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Canvas is rendered",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "No uncaught client errors",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "Twelve load trials",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "passed": 36,
+  "total": 36,
+  "timing_summary": {
+    "choice_to_visible_feedback": {
+      "n": 10,
+      "median_ms": 35.05,
+      "min_ms": 32.1,
+      "max_ms": 49.15,
+      "mean_ms": 36.58
+    },
+    "navigation_to_connected": {
+      "n": 12,
+      "median_ms": 107.28,
+      "min_ms": 92.16,
+      "max_ms": 129.25,
+      "mean_ms": 108.33
+    },
+    "push_button_to_green_man": {
+      "n": 1,
+      "median_ms": 896.67,
+      "min_ms": 896.67,
+      "max_ms": 896.67,
+      "mean_ms": 896.67
+    },
+    "selection_to_peer_confirmation": {
+      "n": 20,
+      "median_ms": 486.7,
+      "min_ms": 228.9,
+      "max_ms": 501.22,
+      "mean_ms": 451.36
+    }
+  }
+}

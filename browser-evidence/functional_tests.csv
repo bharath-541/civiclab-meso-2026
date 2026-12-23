@@ -1,0 +1,37 @@
+test,status,detail
+Two clients join same room,PASS,
+Push-button triggers timer and GREEN MAN phase,PASS,
+Scenario 1: correct feedback and score,PASS,"Correct. Pressing the crossing button triggers the controlled phase change, giving vehicles a clear RED stop signal and pedestrians a protected GREEN crossing window."
+Scenario 1: alternative feedback and score,PASS,Consider this. Entering the carriageway before the demand timer stops traffic exposes pedestrians to approaching vehicles and disrupts orderly junction timing.
+Scenario 1: answer lock,PASS,Both options disabled after first answer.
+Scenario 2: correct feedback and score,PASS,Correct. Road markings work best alongside mutual verification: confirming vehicles have slowed behind the stop line prevents conflict.
+Scenario 2: alternative feedback and score,PASS,Consider this. Markings alone do not physically stop a vehicle; waiting until approaching drivers actually yield keeps the crossing safe.
+Scenario 2: answer lock,PASS,Both options disabled after first answer.
+Scenario 3: correct feedback and score,PASS,"Correct. Staying inside marked lanes and keeping footpaths clear stabilizes traffic gaps, lowers lateral collision risk, and protects pedestrians."
+Scenario 3: alternative feedback and score,PASS,Consider this. Lane straddling and footpath encroachment introduce unpredictable lateral conflicts and push pedestrians into moving traffic.
+Scenario 3: answer lock,PASS,Both options disabled after first answer.
+Marina Barrage storm/high-tide gate toggle updates scene,PASS,
+Scenario 4: correct feedback and score,PASS,Correct. Separating saline tides while capturing urban runoff turns monsoon rain into reliable freshwater storage and reduces urban flooding.
+Scenario 4: alternative feedback and score,PASS,Consider this. Uncontrolled mixing and uncollected runoff waste scarce freshwater while leaving low-lying urban neighbourhoods exposed to flood surges.
+Scenario 4: answer lock,PASS,Both options disabled after first answer.
+Water hardness comparison toggle updates scene,PASS,
+Scenario 5: correct feedback and score,PASS,Correct. Advanced treatment and household stewardship work together; lowering demand preserves reservoir reserves and treatment energy.
+Scenario 5: alternative feedback and score,PASS,Consider this. Membrane filtration and RO require substantial infrastructure and energy; wasting treated tap water still stresses supply systems.
+Scenario 5: answer lock,PASS,Both options disabled after first answer.
+Five-scenario route completion,PASS,
+Individual score privacy,PASS,
+Reset clears individual progress,PASS,
+Peer readiness shared,PASS,
+Scenario switch clears readiness,PASS,
+Twenty peer synchronization trials,PASS,
+Independent room isolation,PASS,
+Invalid API scenario rejected,PASS,
+Invalid room identifier rejected,PASS,
+Camera rotation changes projection,PASS,
+Keyboard activates a choice,PASS,
+Leave and rejoin different room,PASS,
+Rejoin receives current shared scenario,PASS,
+Narrow viewport without horizontal page overflow,PASS,
+Canvas is rendered,PASS,
+No uncaught client errors,PASS,[]
+Twelve load trials,PASS,

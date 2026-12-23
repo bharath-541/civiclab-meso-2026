@@ -1,0 +1,209 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux x64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "poll_interval_ms": 450,
+    "network": "127.0.0.1 loopback, no throttling",
+    "renderer": "@napi-rs/canvas, 1000 × 570 pixels",
+    "client_harness": "Node VM with minimal DOM stand-in, real client script and HTTP requests",
+    "date_utc": "2026-12-23T03:52:02.013Z",
+    "note": "No browser engine or human participants. Timings include harness scheduling; no web page load or real-world usability claim."
+  },
+  "functional_checks": [
+    {
+      "test": "HTML served from local HTTP server",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Two client contexts join shared room",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 1: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Waiting and checking traffic helps reduce conflict between pedestrians and moving vehicles."
+    },
+    {
+      "test": "Scenario 1: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. A crossing signal does not make it safe to step into moving traffic. Wait for permission and check that vehicles have stopped."
+    },
+    {
+      "test": "Scenario 1: answer lock",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 2: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. A marked crossing gives a designated place to cross, but attention to traffic is still essential."
+    },
+    {
+      "test": "Scenario 2: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Road markings alone cannot guarantee that every vehicle will stop. Wait for a safe gap and check traffic."
+    },
+    {
+      "test": "Scenario 2: answer lock",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 3: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. A continuous accessible route supports pedestrians with different mobility needs."
+    },
+    {
+      "test": "Scenario 3: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Sending pedestrians into vehicle space can introduce conflicts. A clear accessible path should be restored."
+    },
+    {
+      "test": "Scenario 3: answer lock",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 4: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Anticipating pedestrians and yielding safely supports responsible sharing of the road."
+    },
+    {
+      "test": "Scenario 4: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Continuing without adjusting your driving risks conflict with a person using the crossing."
+    },
+    {
+      "test": "Scenario 4: answer lock",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario 5: correct feedback and score",
+      "status": "PASS",
+      "detail": "Correct. Water treatment and conservation complement one another. Reducing waste can reduce avoidable demand."
+    },
+    {
+      "test": "Scenario 5: alternative feedback and score",
+      "status": "PASS",
+      "detail": "Consider this. Reclamation requires infrastructure and treatment. It does not make household waste harmless."
+    },
+    {
+      "test": "Scenario 5: answer lock",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Five-scenario route completion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Individual score privacy",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Reset clears individual progress",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Peer readiness shared",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Scenario switch clears readiness",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Twenty peer synchronization trials",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Independent room isolation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Invalid scenario rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Invalid room identifier rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Camera rotation changes rasterized projection",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Rasterized scene has opaque pixels",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Leave and rejoin different room",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Rejoin receives current shared scenario",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Twelve resource fetch trials",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "passed": 31,
+  "total": 31,
+  "timing_summary": {
+    "choice_handler_and_canvas_redraw": {
+      "n": 10,
+      "median_ms": 3.12,
+      "min_ms": 0.68,
+      "max_ms": 4.21,
+      "mean_ms": 2.78
+    },
+    "selection_to_peer_confirmation": {
+      "n": 20,
+      "median_ms": 447.82,
+      "min_ms": 444.8,
+      "max_ms": 458.01,
+      "mean_ms": 450.28
+    },
+    "three_resource_http_fetch": {
+      "n": 12,
+      "median_ms": 1.84,
+      "min_ms": 1.17,
+      "max_ms": 3.03,
+      "mean_ms": 1.81
+    }
+  },
+  "resource_bytes": [
+    {
+      "file": "index.html",
+      "bytes": 2799
+    },
+    {
+      "file": "style.css",
+      "bytes": 4851
+    },
+    {
+      "file": "app.js",
+      "bytes": 13002
+    }
+  ]
+}
